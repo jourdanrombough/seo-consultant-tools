@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jourdanrombough/seo-consultant-tools/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/jourdanrombough/seo-consultant-tools?label=download&color=1a66c2"></a>
+  <a href="https://optimizationtheory.com/wp-content/uploads/seo-consultant-tools-1.2.0.zip"><img alt="Download version 1.2.0" src="https://img.shields.io/badge/download-v1.2.0-1a66c2"></a>
   <img alt="WordPress 5.8+" src="https://img.shields.io/badge/WordPress-5.8%2B-0b2545">
   <img alt="PHP 7.4+" src="https://img.shields.io/badge/PHP-7.4%2B-777bb4">
   <img alt="License GPL-2.0-or-later" src="https://img.shields.io/badge/license-GPL--2.0--or--later-21a366">
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jourdanrombough/seo-consultant-tools/releases/latest"><b>Download the plugin</b></a> ·
+  <a href="https://optimizationtheory.com/wp-content/uploads/seo-consultant-tools-1.2.0.zip"><b>Download the plugin</b></a> ·
   <a href="https://optimizationtheory.com/seo-consultant-tools/"><b>Try the live demo</b></a> ·
   <a href="https://optimizationtheory.com/white-label-seo-audit-tool/">Plugin page</a> ·
   <a href="#quick-start-in-5-minutes">Quick start</a>
@@ -142,7 +142,7 @@ Tabs wrap to two columns, charts stack and every control stays tappable.
 
 ### Option 1: upload the zip (recommended)
 
-1. Download **`seo-consultant-tools.zip`** from the [latest release](https://github.com/jourdanrombough/seo-consultant-tools/releases/latest). Use the zip attached to the release, not GitHub's "Source code" link.
+1. Download the plugin zip from [optimizationtheory.com](https://optimizationtheory.com/wp-content/uploads/seo-consultant-tools-1.2.0.zip) or from the [latest release](https://github.com/jourdanrombough/seo-consultant-tools/releases/latest). Use the zip attached to the release, not GitHub's "Source code" link.
 2. In WordPress go to **Plugins → Add New Plugin → Upload Plugin**.
 3. Choose the zip, click **Install Now**, then **Activate**.
 
